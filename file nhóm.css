@@ -1,0 +1,203 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6f5;
+    color: #2c3e50;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Phần Header & Banner xanh rêu */
+.hero-section {
+    background: linear-gradient(135deg, #21573b 0%, #387c56 100%);
+    color: #ffffff;
+    padding: 28px 8% 85px 8%;
+}
+
+/* Thanh điều hướng */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 60px auto;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+/* Nội dung chính trong Banner */
+.hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.welcome-text {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #d8e29c;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-size: 3.3rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    line-height: 1.65;
+    color: #e8f3ec;
+    max-width: 620px;
+}
+
+/* Phần Thành viên */
+.members-section {
+    padding: 60px 8%;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.members-section h2 {
+    font-size: 1.85rem;
+    color: #1e2d24;
+    margin-bottom: 32px;
+    font-weight: 700;
+}
+
+/* Lưới 5 thẻ thành viên */
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.member-card {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 32px 16px;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid #e6ece8;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.member-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(33, 87, 59, 0.14);
+    border-color: #387c56;
+}
+
+/* Khung ảnh đại diện tròn */
+.avatar {
+    width: 76px;
+    height: 76px;
+    background-color: #f3e5cc;
+    color: #8c6239;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid #e8f3ec;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.member-card:hover .avatar {
+    border-color: #387c56;
+    transform: scale(1.05);
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.member-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #21573b;
+}
+
+.member-card p {
+    font-size: 0.85rem;
+    color: #6c7a71;
+}
+
+/* Chân trang */
+.footer-section {
+    text-align: center;
+    padding: 28px 16px;
+    background-color: #e9eeeb;
+    color: #55665c;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    border-top: 1px solid #dce4df;
+}
+
+.thanks-note {
+    font-weight: 600;
+    color: #21573b;
+    margin-bottom: 6px;
+}
+
+/* Tự động điều chỉnh trên màn hình máy tính bảng / điện thoại */
+@media (max-width: 1024px) {
+    .members-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .members-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .members-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-section {
+        padding: 24px 6% 60px 6%;
+    }
+    .hero-content h1 {
+        font-size: 2.1rem;
+    }
+}
